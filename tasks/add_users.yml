@@ -9,3 +9,5 @@
     password_never_expires: true
     account_disabled: false
   loop: "{{ windows_tuning_add_users }}"
+  loop_control:
+    label: "{{ item.name }}"
